@@ -1,68 +1,42 @@
-<h1 align="center">Hi 👋, I'm Pulkit Saini</h1>
-<h3 align="center">Python Developer | Web developer | Ethical Hacker | Youtuber</h3> 
-<hr> 
-<h3 align='center'>📫 How to reach me</h3>   <br>
-<p align='center'>
-<img src="https://komarev.com/ghpvc/?username=Pulkit-py" alt="pulkit-py" /> <br/>
-<a href="https://twitter.com/Pulkit_py"><img src="https://img.icons8.com/fluent/48/000000/twitter.png"/></a>&nbsp;&nbsp;
-<a href="https://instagram.com/pulkit_py/"><img src="https://img.icons8.com/color/48/000000/instagram-new.png"/></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/pulkit-py/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>&nbsp;&nbsp;
-<a href="https://www.youtube.com/pulkitpy"><img src="https://img.icons8.com/doodle/48/000000/youtube-play--v2.png"/></a>&nbsp;&nbsp;
-<a href="https://pulkit-py.github.io/pulkitpy/"><img src="https://img.icons8.com/office/44/000000/user-location.png"/></a>&nbsp;&nbsp;
-</p>
-<hr>
+# Hi, I'm Pulkit Saini 👋
 
-<p align='center' >
-   
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-%23323330.svg?style=for-the-badge&logo=python&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/Fastapi-%23323330.svg?style=for-the-badge&logo=fastapi) 
-![Flask](https://img.shields.io/badge/Flask-%23323330.svg?style=for-the-badge&logo=flask) 
-![Django](https://img.shields.io/badge/Django-%23323330.svg?style=for-the-badge&logo=Django) 
-![tensorflow](https://img.shields.io/badge/tensorflow-%23323330.svg?style=for-the-badge&logo=tensorflow) 
-![keras](https://img.shields.io/badge/keras-%23323330.svg?style=for-the-badge&logo=keras) 
-![git](https://img.shields.io/badge/git-%23323330.svg?style=for-the-badge&logo=git) 
-![opencv](https://img.shields.io/badge/opencv-%23323330.svg?style=for-the-badge&logo=opencv) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript) 
-![HTML5](https://img.shields.io/badge/html5-%23323330.svg?style=for-the-badge&logo=html5) 
-![Firebase](https://img.shields.io/badge/firebase-%23323330.svg?style=for-the-badge&logo=firebase) 
-![Heroku](https://img.shields.io/badge/heroku-%23323330.svg?style=for-the-badge&logo=heroku) 
-![Netlify](https://img.shields.io/badge/netlify-%23323330.svg?style=for-the-badge&logo=netlify) 
-![Express.js](https://img.shields.io/badge/express.js-%23323330.svg?style=for-the-badge&logo=express) 
-![NodeJS](https://img.shields.io/badge/node.js-%23323330.svg?style=for-the-badge&logo=node.js) 
-![Socket.io](https://img.shields.io/badge/Socket.io-%23323330.svg?style=for-the-badge&logo=socket.io) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%23323330.svg?style=for-the-badge&logo=mongodb) 	
-![MySQL](https://img.shields.io/badge/mysql-%23323330.svg?style=for-the-badge&logo=mysql)
-![Postman](https://img.shields.io/badge/Postman-%23323330.svg?style=for-the-badge&logo=postman)
- 
-  
-# Stats
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=pulkit-py&theme=dark)<br/>
-![Pulkit Saini's github stats](https://github-readme-stats.vercel.app/api?username=Pulkit-py&count_private=true&show_icons=true&hide=stars&theme=dark)<br/>
-![Pulkit Saini's github Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Pulkit-py&layout=compact&theme=dark)<br/>
+**I build software that businesses run on: SaaS products, ERPs, WhatsApp platforms and AI tools.**
 
-  
- 
+- 🏢 **Technical Director** at [GatiQ](https://gatiq.in), an IT services and product company
+- 🏢 **Co-founder & CTO** at [Py Digital Solution](https://www.pydigitalsolution.me/), which builds websites, apps and business software
+- 🎓 **Pursuing an M.Tech in Computer Science** at NIT Sikkim, class of 2028
+- 💼 Building since 2017, with 100+ projects delivered for 50+ clients
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Pulkit-py&theme=dark&margin-w=4)
+### 📅 [Book a call with me](https://calendar.pyconnects.com/book/pulkit-saini-gatiq)
 
-### ✍️ Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🚀 Products
 
-<!--
-**Pulkit-Py/pulkit-py** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| Product | What it does |
+|---|---|
+| [**Py Connects**](https://pyconnects.com/) | Business email, chat, calendar, files and documents in one place |
+| [**Q-Message**](https://qmessage.vercel.app/) | Shared WhatsApp inbox with chatbots, campaigns and an API |
+| [**Q-Reward**](https://rewards.gatiq.in/) | QR-based rewards for manufacturers and their karigars |
+| [**Py School**](https://www.pyschoolsolutions.com/) | Admissions, attendance, fees and exams for Indian schools |
 
+## 🧩 Open source
 
-Here are some ideas to get you started:
+| Project | What it does | Install |
+|---|---|---|
+| [**pyforgeai**](https://github.com/Pulkit-Py/pyforgeai) | Lightweight async framework for building AI agents | `pip install pyforgeai` |
+| [**postman2openapi**](https://github.com/Pulkit-Py/postman2openapi) | Converts Postman collections to OpenAPI 3.0 | `pip install postman2openapi` |
+| [**geopointdb**](https://github.com/Pulkit-Py/geopointdb) | Offline coordinates for 220,000+ cities | `pip install geopointdb` |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
- </p>
+## 🛠️ Tech I work with
+
+- **Languages:** Python, TypeScript, JavaScript
+- **Backend:** FastAPI, Flask, NestJS, Node.js, Express
+- **Frontend and mobile:** React, Next.js, Astro, Tailwind CSS, React Native (Expo)
+- **Data:** PostgreSQL, Redis, Supabase, SQLite
+- **AI and computer vision:** LLM agents, OpenCV
+- **Infrastructure:** Docker, Linux, Nginx, Vercel
+
+## 📫 Connect with me
+
+Have a product to build, or a process stuck in spreadsheets? **[Pick a time that suits you](https://calendar.pyconnects.com/book/pulkit-saini-gatiq)** and tell me about it.
+
+[LinkedIn](https://www.linkedin.com/in/pulkit-py/) · [X](https://x.com/pulkit_py) · [YouTube](https://www.youtube.com/pulkitpy) · [Instagram](https://www.instagram.com/pulkit_py/)
