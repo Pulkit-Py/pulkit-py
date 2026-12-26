@@ -36,7 +36,7 @@ My teams have delivered 100+ projects for 50+ clients, and we run four products 
 | Product | Who it helps | What it does |
 |---|---|---|
 | [**Py Connects**](https://pyconnects.com/) | Companies tired of separate logins | Puts business email, chat, calendar, files and documents in one account |
-| [**Q-Message**](https://qmessage.vercel.app/) | Teams that sell and support on WhatsApp | Gives everyone one inbox, with chatbots, campaigns and an API |
+| [**Q-Message**](https://qmessage.in/) | Teams that sell and support on WhatsApp | Gives everyone one inbox, with chatbots, campaigns and an API |
 | [**Q-Reward**](https://rewards.gatiq.in/) | Manufacturers who sell through karigars | Turns each QR scan into points that can be redeemed at a shop counter |
 | [**Py School**](https://www.pyschoolsolutions.com/) | Indian schools | Handles admissions, attendance, fees, exams and parent accounts. Live in 6+ schools with 1,200+ students |
 
